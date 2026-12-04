@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "minAppVersion": "0.2.68",
- "appVersion": "0.2.68",
+ "minAppVersion": "0.2.69",
+ "appVersion": "0.2.69",
  "presets": [
   {
    "id": "builtin-soft-glow",
@@ -41924,6 +41924,753 @@
         "y": 215
        }
       ]
+     }
+    }
+   }
+  },
+  {
+   "id": "builtin-ladder-250d-negative",
+   "name": "Vision3 250D · Negative",
+   "category": "Genzō",
+   "look": {
+    "toneMapper": "cst",
+    "cst": {
+     "tone": "film",
+     "gamut": "compress",
+     "output": "app",
+     "white": 16,
+     "film": {
+      "stock": "kodak_vision3_250d",
+      "print": "kodak_2383",
+      "exposureEv": 0,
+      "filmGamma": 1,
+      "printExposure": 1,
+      "yFilterShift": 0,
+      "mFilterShift": 0,
+      "scanLevels": true,
+      "printGamma": 1,
+      "preflash": 0,
+      "couplers": 1,
+      "colourRolloff": 0,
+      "negativeScan": true,
+      "grain": 1,
+      "format": 35,
+      "halation": 1,
+      "colour": "stock",
+      "grainStock": "",
+      "grainSize": 1,
+      "detail": 1,
+      "halationSpread": 1,
+      "anamorphic": 1,
+      "grainShadows": 1,
+      "colourGrain": 1,
+      "halationTint": 0,
+      "halationThreshold": 0
+     },
+     "strength": 1
+    }
+   },
+   "cs2": {
+    "look": {
+     "toneMapper": "cst",
+     "cst": {
+      "tone": "film",
+      "gamut": "compress",
+      "output": "app",
+      "white": 16,
+      "film": {
+       "stock": "kodak_vision3_250d",
+       "print": "kodak_2383",
+       "exposureEv": 0,
+       "filmGamma": 1,
+       "printExposure": 1,
+       "yFilterShift": 0,
+       "mFilterShift": 0,
+       "scanLevels": true,
+       "printGamma": 1,
+       "preflash": 0,
+       "couplers": 1,
+       "colourRolloff": 0,
+       "negativeScan": true,
+       "grain": 1,
+       "format": 35,
+       "halation": 1,
+       "colour": "stock",
+       "grainStock": "",
+       "grainSize": 1,
+       "detail": 1,
+       "halationSpread": 1,
+       "anamorphic": 1,
+       "grainShadows": 1,
+       "colourGrain": 1,
+       "halationTint": 0,
+       "halationThreshold": 0
+      },
+      "strength": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "builtin-ladder-250d-print-soft",
+   "name": "Vision3 250D · Print soft",
+   "category": "Genzō",
+   "look": {
+    "toneMapper": "cst",
+    "cst": {
+     "tone": "film",
+     "gamut": "compress",
+     "output": "app",
+     "white": 16,
+     "film": {
+      "stock": "kodak_vision3_250d",
+      "print": "kodak_2383",
+      "exposureEv": 0,
+      "filmGamma": 1,
+      "printExposure": 1,
+      "yFilterShift": 0,
+      "mFilterShift": 0,
+      "scanLevels": true,
+      "printGamma": 0.9,
+      "preflash": 0.02,
+      "couplers": 1,
+      "colourRolloff": 0,
+      "negativeScan": false,
+      "grain": 1,
+      "format": 35,
+      "halation": 1,
+      "colour": "stock",
+      "grainStock": "",
+      "grainSize": 1,
+      "detail": 1,
+      "halationSpread": 1,
+      "anamorphic": 1,
+      "grainShadows": 1,
+      "colourGrain": 1,
+      "halationTint": 0,
+      "halationThreshold": 0
+     },
+     "strength": 1
+    }
+   },
+   "cs2": {
+    "look": {
+     "toneMapper": "cst",
+     "cst": {
+      "tone": "film",
+      "gamut": "compress",
+      "output": "app",
+      "white": 16,
+      "film": {
+       "stock": "kodak_vision3_250d",
+       "print": "kodak_2383",
+       "exposureEv": 0,
+       "filmGamma": 1,
+       "printExposure": 1,
+       "yFilterShift": 0,
+       "mFilterShift": 0,
+       "scanLevels": true,
+       "printGamma": 0.9,
+       "preflash": 0.02,
+       "couplers": 1,
+       "colourRolloff": 0,
+       "negativeScan": false,
+       "grain": 1,
+       "format": 35,
+       "halation": 1,
+       "colour": "stock",
+       "grainStock": "",
+       "grainSize": 1,
+       "detail": 1,
+       "halationSpread": 1,
+       "anamorphic": 1,
+       "grainShadows": 1,
+       "colourGrain": 1,
+       "halationTint": 0,
+       "halationThreshold": 0
+      },
+      "strength": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "builtin-ladder-250d-print",
+   "name": "Vision3 250D · Print",
+   "category": "Genzō",
+   "look": {
+    "toneMapper": "cst",
+    "cst": {
+     "tone": "film",
+     "gamut": "compress",
+     "output": "app",
+     "white": 16,
+     "film": {
+      "stock": "kodak_vision3_250d",
+      "print": "kodak_2383",
+      "exposureEv": 0,
+      "filmGamma": 1,
+      "printExposure": 1,
+      "yFilterShift": 0,
+      "mFilterShift": 0,
+      "scanLevels": true,
+      "printGamma": 1,
+      "preflash": 0,
+      "couplers": 1,
+      "colourRolloff": 0,
+      "negativeScan": false,
+      "grain": 1,
+      "format": 35,
+      "halation": 1,
+      "colour": "stock",
+      "grainStock": "",
+      "grainSize": 1,
+      "detail": 1,
+      "halationSpread": 1,
+      "anamorphic": 1,
+      "grainShadows": 1,
+      "colourGrain": 1,
+      "halationTint": 0,
+      "halationThreshold": 0
+     },
+     "strength": 1
+    }
+   },
+   "cs2": {
+    "look": {
+     "toneMapper": "cst",
+     "cst": {
+      "tone": "film",
+      "gamut": "compress",
+      "output": "app",
+      "white": 16,
+      "film": {
+       "stock": "kodak_vision3_250d",
+       "print": "kodak_2383",
+       "exposureEv": 0,
+       "filmGamma": 1,
+       "printExposure": 1,
+       "yFilterShift": 0,
+       "mFilterShift": 0,
+       "scanLevels": true,
+       "printGamma": 1,
+       "preflash": 0,
+       "couplers": 1,
+       "colourRolloff": 0,
+       "negativeScan": false,
+       "grain": 1,
+       "format": 35,
+       "halation": 1,
+       "colour": "stock",
+       "grainStock": "",
+       "grainSize": 1,
+       "detail": 1,
+       "halationSpread": 1,
+       "anamorphic": 1,
+       "grainShadows": 1,
+       "colourGrain": 1,
+       "halationTint": 0,
+       "halationThreshold": 0
+      },
+      "strength": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "builtin-ladder-250d-print-dense",
+   "name": "Vision3 250D · Print dense",
+   "category": "Genzō",
+   "look": {
+    "toneMapper": "cst",
+    "cst": {
+     "tone": "film",
+     "gamut": "compress",
+     "output": "app",
+     "white": 16,
+     "film": {
+      "stock": "kodak_vision3_250d",
+      "print": "kodak_2383",
+      "exposureEv": 0,
+      "filmGamma": 1,
+      "printExposure": 1,
+      "yFilterShift": 0,
+      "mFilterShift": 0,
+      "scanLevels": true,
+      "printGamma": 1.15,
+      "preflash": 0,
+      "couplers": 1,
+      "colourRolloff": 0,
+      "negativeScan": false,
+      "grain": 1,
+      "format": 35,
+      "halation": 1,
+      "colour": "stock",
+      "grainStock": "",
+      "grainSize": 1,
+      "detail": 1,
+      "halationSpread": 1,
+      "anamorphic": 1,
+      "grainShadows": 1,
+      "colourGrain": 1,
+      "halationTint": 0,
+      "halationThreshold": 0
+     },
+     "strength": 1
+    }
+   },
+   "cs2": {
+    "look": {
+     "toneMapper": "cst",
+     "cst": {
+      "tone": "film",
+      "gamut": "compress",
+      "output": "app",
+      "white": 16,
+      "film": {
+       "stock": "kodak_vision3_250d",
+       "print": "kodak_2383",
+       "exposureEv": 0,
+       "filmGamma": 1,
+       "printExposure": 1,
+       "yFilterShift": 0,
+       "mFilterShift": 0,
+       "scanLevels": true,
+       "printGamma": 1.15,
+       "preflash": 0,
+       "couplers": 1,
+       "colourRolloff": 0,
+       "negativeScan": false,
+       "grain": 1,
+       "format": 35,
+       "halation": 1,
+       "colour": "stock",
+       "grainStock": "",
+       "grainSize": 1,
+       "detail": 1,
+       "halationSpread": 1,
+       "anamorphic": 1,
+       "grainShadows": 1,
+       "colourGrain": 1,
+       "halationTint": 0,
+       "halationThreshold": 0
+      },
+      "strength": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "builtin-ladder-500t-negative",
+   "name": "Vision3 500T · Negative",
+   "category": "Genzō",
+   "look": {
+    "toneMapper": "cst",
+    "cst": {
+     "tone": "film",
+     "gamut": "compress",
+     "output": "app",
+     "white": 16,
+     "film": {
+      "stock": "kodak_vision3_500t",
+      "print": "kodak_2383",
+      "exposureEv": 0,
+      "filmGamma": 1,
+      "printExposure": 1,
+      "yFilterShift": 0,
+      "mFilterShift": 0,
+      "scanLevels": true,
+      "printGamma": 1,
+      "preflash": 0,
+      "couplers": 1,
+      "colourRolloff": 0,
+      "negativeScan": true,
+      "grain": 1,
+      "format": 35,
+      "halation": 1,
+      "colour": "stock",
+      "grainStock": "",
+      "grainSize": 1,
+      "detail": 1,
+      "halationSpread": 1,
+      "anamorphic": 1,
+      "grainShadows": 1,
+      "colourGrain": 1,
+      "halationTint": 0,
+      "halationThreshold": 0
+     },
+     "strength": 1
+    }
+   },
+   "cs2": {
+    "look": {
+     "toneMapper": "cst",
+     "cst": {
+      "tone": "film",
+      "gamut": "compress",
+      "output": "app",
+      "white": 16,
+      "film": {
+       "stock": "kodak_vision3_500t",
+       "print": "kodak_2383",
+       "exposureEv": 0,
+       "filmGamma": 1,
+       "printExposure": 1,
+       "yFilterShift": 0,
+       "mFilterShift": 0,
+       "scanLevels": true,
+       "printGamma": 1,
+       "preflash": 0,
+       "couplers": 1,
+       "colourRolloff": 0,
+       "negativeScan": true,
+       "grain": 1,
+       "format": 35,
+       "halation": 1,
+       "colour": "stock",
+       "grainStock": "",
+       "grainSize": 1,
+       "detail": 1,
+       "halationSpread": 1,
+       "anamorphic": 1,
+       "grainShadows": 1,
+       "colourGrain": 1,
+       "halationTint": 0,
+       "halationThreshold": 0
+      },
+      "strength": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "builtin-ladder-500t-print",
+   "name": "Vision3 500T · Print",
+   "category": "Genzō",
+   "look": {
+    "toneMapper": "cst",
+    "cst": {
+     "tone": "film",
+     "gamut": "compress",
+     "output": "app",
+     "white": 16,
+     "film": {
+      "stock": "kodak_vision3_500t",
+      "print": "kodak_2383",
+      "exposureEv": 0,
+      "filmGamma": 1,
+      "printExposure": 1,
+      "yFilterShift": 0,
+      "mFilterShift": 0,
+      "scanLevels": true,
+      "printGamma": 1,
+      "preflash": 0,
+      "couplers": 1,
+      "colourRolloff": 0,
+      "negativeScan": false,
+      "grain": 1,
+      "format": 35,
+      "halation": 1,
+      "colour": "stock",
+      "grainStock": "",
+      "grainSize": 1,
+      "detail": 1,
+      "halationSpread": 1,
+      "anamorphic": 1,
+      "grainShadows": 1,
+      "colourGrain": 1,
+      "halationTint": 0,
+      "halationThreshold": 0
+     },
+     "strength": 1
+    }
+   },
+   "cs2": {
+    "look": {
+     "toneMapper": "cst",
+     "cst": {
+      "tone": "film",
+      "gamut": "compress",
+      "output": "app",
+      "white": 16,
+      "film": {
+       "stock": "kodak_vision3_500t",
+       "print": "kodak_2383",
+       "exposureEv": 0,
+       "filmGamma": 1,
+       "printExposure": 1,
+       "yFilterShift": 0,
+       "mFilterShift": 0,
+       "scanLevels": true,
+       "printGamma": 1,
+       "preflash": 0,
+       "couplers": 1,
+       "colourRolloff": 0,
+       "negativeScan": false,
+       "grain": 1,
+       "format": 35,
+       "halation": 1,
+       "colour": "stock",
+       "grainStock": "",
+       "grainSize": 1,
+       "detail": 1,
+       "halationSpread": 1,
+       "anamorphic": 1,
+       "grainShadows": 1,
+       "colourGrain": 1,
+       "halationTint": 0,
+       "halationThreshold": 0
+      },
+      "strength": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "builtin-ladder-portra400-paper",
+   "name": "Portra 400 · Paper",
+   "category": "Genzō",
+   "look": {
+    "toneMapper": "cst",
+    "cst": {
+     "tone": "film",
+     "gamut": "compress",
+     "output": "app",
+     "white": 16,
+     "film": {
+      "stock": "kodak_portra_400",
+      "print": "kodak_portra_endura",
+      "exposureEv": 0,
+      "filmGamma": 1,
+      "printExposure": 1,
+      "yFilterShift": 0,
+      "mFilterShift": 0,
+      "scanLevels": true,
+      "printGamma": 1,
+      "preflash": 0,
+      "couplers": 1,
+      "colourRolloff": 0,
+      "negativeScan": false,
+      "grain": 1,
+      "format": 35,
+      "halation": 1,
+      "colour": "stock",
+      "grainStock": "",
+      "grainSize": 1,
+      "detail": 1,
+      "halationSpread": 1,
+      "anamorphic": 1,
+      "grainShadows": 1,
+      "colourGrain": 1,
+      "halationTint": 0,
+      "halationThreshold": 0
+     },
+     "strength": 1
+    }
+   },
+   "cs2": {
+    "look": {
+     "toneMapper": "cst",
+     "cst": {
+      "tone": "film",
+      "gamut": "compress",
+      "output": "app",
+      "white": 16,
+      "film": {
+       "stock": "kodak_portra_400",
+       "print": "kodak_portra_endura",
+       "exposureEv": 0,
+       "filmGamma": 1,
+       "printExposure": 1,
+       "yFilterShift": 0,
+       "mFilterShift": 0,
+       "scanLevels": true,
+       "printGamma": 1,
+       "preflash": 0,
+       "couplers": 1,
+       "colourRolloff": 0,
+       "negativeScan": false,
+       "grain": 1,
+       "format": 35,
+       "halation": 1,
+       "colour": "stock",
+       "grainStock": "",
+       "grainSize": 1,
+       "detail": 1,
+       "halationSpread": 1,
+       "anamorphic": 1,
+       "grainShadows": 1,
+       "colourGrain": 1,
+       "halationTint": 0,
+       "halationThreshold": 0
+      },
+      "strength": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "builtin-ladder-portra400-paper-soft",
+   "name": "Portra 400 · Paper soft",
+   "category": "Genzō",
+   "look": {
+    "toneMapper": "cst",
+    "cst": {
+     "tone": "film",
+     "gamut": "compress",
+     "output": "app",
+     "white": 16,
+     "film": {
+      "stock": "kodak_portra_400",
+      "print": "kodak_portra_endura",
+      "exposureEv": 0,
+      "filmGamma": 1,
+      "printExposure": 1,
+      "yFilterShift": 0,
+      "mFilterShift": 0,
+      "scanLevels": true,
+      "printGamma": 0.9,
+      "preflash": 0.02,
+      "couplers": 1,
+      "colourRolloff": 0,
+      "negativeScan": false,
+      "grain": 1,
+      "format": 35,
+      "halation": 1,
+      "colour": "stock",
+      "grainStock": "",
+      "grainSize": 1,
+      "detail": 1,
+      "halationSpread": 1,
+      "anamorphic": 1,
+      "grainShadows": 1,
+      "colourGrain": 1,
+      "halationTint": 0,
+      "halationThreshold": 0
+     },
+     "strength": 1
+    }
+   },
+   "cs2": {
+    "look": {
+     "toneMapper": "cst",
+     "cst": {
+      "tone": "film",
+      "gamut": "compress",
+      "output": "app",
+      "white": 16,
+      "film": {
+       "stock": "kodak_portra_400",
+       "print": "kodak_portra_endura",
+       "exposureEv": 0,
+       "filmGamma": 1,
+       "printExposure": 1,
+       "yFilterShift": 0,
+       "mFilterShift": 0,
+       "scanLevels": true,
+       "printGamma": 0.9,
+       "preflash": 0.02,
+       "couplers": 1,
+       "colourRolloff": 0,
+       "negativeScan": false,
+       "grain": 1,
+       "format": 35,
+       "halation": 1,
+       "colour": "stock",
+       "grainStock": "",
+       "grainSize": 1,
+       "detail": 1,
+       "halationSpread": 1,
+       "anamorphic": 1,
+       "grainShadows": 1,
+       "colourGrain": 1,
+       "halationTint": 0,
+       "halationThreshold": 0
+      },
+      "strength": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "builtin-ladder-pro400h-paper",
+   "name": "Pro 400H · Paper",
+   "category": "Genzō",
+   "look": {
+    "toneMapper": "cst",
+    "cst": {
+     "tone": "film",
+     "gamut": "compress",
+     "output": "app",
+     "white": 16,
+     "film": {
+      "stock": "fujifilm_pro_400h",
+      "print": "fujifilm_crystal_archive_typeii",
+      "exposureEv": 0,
+      "filmGamma": 1,
+      "printExposure": 1,
+      "yFilterShift": 0,
+      "mFilterShift": 0,
+      "scanLevels": true,
+      "printGamma": 1,
+      "preflash": 0,
+      "couplers": 1,
+      "colourRolloff": 0,
+      "negativeScan": false,
+      "grain": 1,
+      "format": 35,
+      "halation": 1,
+      "colour": "stock",
+      "grainStock": "",
+      "grainSize": 1,
+      "detail": 1,
+      "halationSpread": 1,
+      "anamorphic": 1,
+      "grainShadows": 1,
+      "colourGrain": 1,
+      "halationTint": 0,
+      "halationThreshold": 0
+     },
+     "strength": 1
+    }
+   },
+   "cs2": {
+    "look": {
+     "toneMapper": "cst",
+     "cst": {
+      "tone": "film",
+      "gamut": "compress",
+      "output": "app",
+      "white": 16,
+      "film": {
+       "stock": "fujifilm_pro_400h",
+       "print": "fujifilm_crystal_archive_typeii",
+       "exposureEv": 0,
+       "filmGamma": 1,
+       "printExposure": 1,
+       "yFilterShift": 0,
+       "mFilterShift": 0,
+       "scanLevels": true,
+       "printGamma": 1,
+       "preflash": 0,
+       "couplers": 1,
+       "colourRolloff": 0,
+       "negativeScan": false,
+       "grain": 1,
+       "format": 35,
+       "halation": 1,
+       "colour": "stock",
+       "grainStock": "",
+       "grainSize": 1,
+       "detail": 1,
+       "halationSpread": 1,
+       "anamorphic": 1,
+       "grainShadows": 1,
+       "colourGrain": 1,
+       "halationTint": 0,
+       "halationThreshold": 0
+      },
+      "strength": 1
      }
     }
    }
