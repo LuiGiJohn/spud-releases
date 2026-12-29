@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "minAppVersion": "0.2.88",
- "appVersion": "0.2.88",
+ "minAppVersion": "0.2.89",
+ "appVersion": "0.2.89",
  "presets": [
   {
    "id": "builtin-soft-glow",
